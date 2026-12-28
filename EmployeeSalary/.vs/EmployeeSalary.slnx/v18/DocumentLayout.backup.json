@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\source\\repos\\EmployeeSalary\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B8C5AB4D-4186-4908-89A2-CF025E16FF70}|EmployeeSalary\\EmployeeSalary.csproj|C:\\Users\\hp\\source\\repos\\EmployeeSalary\\employeesalary\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B8C5AB4D-4186-4908-89A2-CF025E16FF70}|EmployeeSalary\\EmployeeSalary.csproj|solutionrelative:employeesalary\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\EmployeeSalary\\EmployeeSalary\\Form1.cs",
+              "RelativeDocumentMoniker": "EmployeeSalary\\Form1.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\EmployeeSalary\\EmployeeSalary\\Form1.cs [Design]",
+              "RelativeToolTip": "EmployeeSalary\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T16:18:31.883Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
