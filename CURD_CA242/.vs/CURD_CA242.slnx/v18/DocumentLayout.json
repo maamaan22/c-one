@@ -1,0 +1,66 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\source\\repos\\CURD_CA242\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{965977BB-D44A-486A-8A67-5CDE03C97B43}|CURD_CA242\\CURD_CA242.csproj|C:\\Users\\hp\\source\\repos\\CURD_CA242\\curd_ca242\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{965977BB-D44A-486A-8A67-5CDE03C97B43}|CURD_CA242\\CURD_CA242.csproj|solutionrelative:curd_ca242\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{965977BB-D44A-486A-8A67-5CDE03C97B43}|CURD_CA242\\CURD_CA242.csproj|C:\\Users\\hp\\source\\repos\\CURD_CA242\\curd_ca242\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{965977BB-D44A-486A-8A67-5CDE03C97B43}|CURD_CA242\\CURD_CA242.csproj|solutionrelative:curd_ca242\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1760,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\CURD_CA242\\CURD_CA242\\Form1.cs",
+              "RelativeDocumentMoniker": "CURD_CA242\\Form1.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\CURD_CA242\\CURD_CA242\\Form1.cs [Design]",
+              "RelativeToolTip": "CURD_CA242\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T10:00:44.032Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\CURD_CA242\\CURD_CA242\\Form1.cs",
+              "RelativeDocumentMoniker": "CURD_CA242\\Form1.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\CURD_CA242\\CURD_CA242\\Form1.cs",
+              "RelativeToolTip": "CURD_CA242\\Form1.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAgwKAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T16:19:32.586Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

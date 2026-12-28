@@ -1,0 +1,10 @@
+C:\Users\hp\source\repos\CURD_CA242\CURD_CA242\bin\Debug\CURD_CA242.exe.config
+C:\Users\hp\source\repos\CURD_CA242\CURD_CA242\bin\Debug\CURD_CA242.exe
+C:\Users\hp\source\repos\CURD_CA242\CURD_CA242\bin\Debug\CURD_CA242.pdb
+C:\Users\hp\source\repos\CURD_CA242\CURD_CA242\obj\Debug\CURD_CA242.csproj.AssemblyReference.cache
+C:\Users\hp\source\repos\CURD_CA242\CURD_CA242\obj\Debug\CURD_CA242.Form1.resources
+C:\Users\hp\source\repos\CURD_CA242\CURD_CA242\obj\Debug\CURD_CA242.Properties.Resources.resources
+C:\Users\hp\source\repos\CURD_CA242\CURD_CA242\obj\Debug\CURD_CA242.csproj.GenerateResource.cache
+C:\Users\hp\source\repos\CURD_CA242\CURD_CA242\obj\Debug\CURD_CA242.csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\CURD_CA242\CURD_CA242\obj\Debug\CURD_CA242.exe
+C:\Users\hp\source\repos\CURD_CA242\CURD_CA242\obj\Debug\CURD_CA242.pdb
