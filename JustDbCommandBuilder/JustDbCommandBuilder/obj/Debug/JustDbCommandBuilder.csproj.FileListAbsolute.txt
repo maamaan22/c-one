@@ -1,0 +1,10 @@
+C:\Users\hp\source\repos\JustDbCommandBuilder\JustDbCommandBuilder\bin\Debug\JustDbCommandBuilder.exe.config
+C:\Users\hp\source\repos\JustDbCommandBuilder\JustDbCommandBuilder\bin\Debug\JustDbCommandBuilder.exe
+C:\Users\hp\source\repos\JustDbCommandBuilder\JustDbCommandBuilder\bin\Debug\JustDbCommandBuilder.pdb
+C:\Users\hp\source\repos\JustDbCommandBuilder\JustDbCommandBuilder\obj\Debug\JustDbCommandBuilder.csproj.AssemblyReference.cache
+C:\Users\hp\source\repos\JustDbCommandBuilder\JustDbCommandBuilder\obj\Debug\JustDbCommandBuilder.Properties.Resources.resources
+C:\Users\hp\source\repos\JustDbCommandBuilder\JustDbCommandBuilder\obj\Debug\JustDbCommandBuilder.csproj.GenerateResource.cache
+C:\Users\hp\source\repos\JustDbCommandBuilder\JustDbCommandBuilder\obj\Debug\JustDbCommandBuilder.csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\JustDbCommandBuilder\JustDbCommandBuilder\obj\Debug\JustDbCommandBuilder.exe
+C:\Users\hp\source\repos\JustDbCommandBuilder\JustDbCommandBuilder\obj\Debug\JustDbCommandBuilder.pdb
+C:\Users\hp\source\repos\JustDbCommandBuilder\JustDbCommandBuilder\obj\Debug\JustDbCommandBuilder.Form1.resources
