@@ -1,0 +1,10 @@
+C:\Users\hp\source\repos\FileEx\FileEx\bin\Debug\FileEx.exe.config
+C:\Users\hp\source\repos\FileEx\FileEx\bin\Debug\FileEx.exe
+C:\Users\hp\source\repos\FileEx\FileEx\bin\Debug\FileEx.pdb
+C:\Users\hp\source\repos\FileEx\FileEx\obj\Debug\FileEx.csproj.AssemblyReference.cache
+C:\Users\hp\source\repos\FileEx\FileEx\obj\Debug\FileEx.Form1.resources
+C:\Users\hp\source\repos\FileEx\FileEx\obj\Debug\FileEx.Properties.Resources.resources
+C:\Users\hp\source\repos\FileEx\FileEx\obj\Debug\FileEx.csproj.GenerateResource.cache
+C:\Users\hp\source\repos\FileEx\FileEx\obj\Debug\FileEx.csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\FileEx\FileEx\obj\Debug\FileEx.exe
+C:\Users\hp\source\repos\FileEx\FileEx\obj\Debug\FileEx.pdb
